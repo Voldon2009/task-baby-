@@ -70,7 +70,7 @@ python app.py                                   # http://localhost:8000
 
 ## Сайт
 
-**Адрес:** https://ИМЯ-СЕРВИСА.onrender.com
+**Адрес:** https://baby-diary-azim.onrender.com
 
 На сайте две формы:
 1. **Разбор записи:** фраза на узбекском (латиница или кириллица) → запись из 6 полей. Используется `parse_diary.parse_phrase`.
@@ -81,11 +81,11 @@ python app.py                                   # http://localhost:8000
 **JSON API:**
 
 ```bash
-curl -X POST https://ИМЯ-СЕРВИСА.onrender.com/parse \
+curl -X POST https://baby-diary-azim.onrender.com/parse \
      -H "Content-Type: application/json" -d '{"text": "chap ko`krak 15 daqiqa"}'
 # {"event":"breastfeeding","side":"left","duration_min":15,"amount_ml":null,"temperature":null,"diaper":null}
 
-curl -X POST https://ИМЯ-СЕРВИСА.onrender.com/predict \
+curl -X POST https://baby-diary-azim.onrender.com/predict \
      -H "Content-Type: application/json" -d '{"baby_id": "B15", "wake_time": "2026-10-16T09:00"}'
 # {"baby_id":"B15","wake_time":"2026-10-16 09:00","minutes_until_sleep":108,"sleep_at":"10:48"}
 ```
