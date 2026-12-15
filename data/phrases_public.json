@@ -1,0 +1,482 @@
+[
+  {
+    "id": "F001",
+    "text": "Aralashma 90 ml ichdi",
+    "label": {
+      "event": "bottle",
+      "side": null,
+      "duration_min": null,
+      "amount_ml": 90,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F002",
+    "text": "Yarim soat uxladi",
+    "label": {
+      "event": "sleep",
+      "side": null,
+      "duration_min": 30,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F003",
+    "text": "O'ng ko'krak yigirma daqiqa",
+    "label": {
+      "event": "breastfeeding",
+      "side": "right",
+      "duration_min": 20,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F004",
+    "text": "30 min uxladi",
+    "label": {
+      "event": "sleep",
+      "side": null,
+      "duration_min": 30,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F005",
+    "text": "чап кўкракдан 25 дақиқа эмди",
+    "label": {
+      "event": "breastfeeding",
+      "side": "left",
+      "duration_min": 25,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F006",
+    "text": "o'ng ko'krak 25 daqiqa",
+    "label": {
+      "event": "breastfeeding",
+      "side": "right",
+      "duration_min": 25,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F007",
+    "text": "80 ml sut berdim",
+    "label": {
+      "event": "bottle",
+      "side": null,
+      "duration_min": null,
+      "amount_ml": 80,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F008",
+    "text": "45 min uxlab turdi",
+    "label": {
+      "event": "sleep",
+      "side": null,
+      "duration_min": 45,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F009",
+    "text": "Bir soat 20 daqiqa uxladi",
+    "label": {
+      "event": "sleep",
+      "side": null,
+      "duration_min": 80,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F010",
+    "text": "1 soat uxlab turdi",
+    "label": {
+      "event": "sleep",
+      "side": null,
+      "duration_min": 60,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F011",
+    "text": "chap ko'krak 25 daqiqa",
+    "label": {
+      "event": "breastfeeding",
+      "side": "left",
+      "duration_min": 25,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F012",
+    "text": "таглик алмаштирилди, ҳўл",
+    "label": {
+      "event": "diaper",
+      "side": null,
+      "duration_min": null,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": "wet"
+    }
+  },
+  {
+    "id": "F013",
+    "text": "200 ml sut berdim",
+    "label": {
+      "event": "bottle",
+      "side": null,
+      "duration_min": null,
+      "amount_ml": 200,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F014",
+    "text": "o'ng ko'krak 20 daqiqa",
+    "label": {
+      "event": "breastfeeding",
+      "side": "right",
+      "duration_min": 20,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F015",
+    "text": "ikki soat uxlab turdi",
+    "label": {
+      "event": "sleep",
+      "side": null,
+      "duration_min": 120,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F016",
+    "text": "90 мл сут бердим",
+    "label": {
+      "event": "bottle",
+      "side": null,
+      "duration_min": null,
+      "amount_ml": 90,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F017",
+    "text": "Ikki soat uxlab turdi",
+    "label": {
+      "event": "sleep",
+      "side": null,
+      "duration_min": 120,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F018",
+    "text": "o'ng ko'krakdan 40 min emdi",
+    "label": {
+      "event": "breastfeeding",
+      "side": "right",
+      "duration_min": 40,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F019",
+    "text": "қирқ беш дақиқа ухлади",
+    "label": {
+      "event": "sleep",
+      "side": null,
+      "duration_min": 45,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F020",
+    "text": "ho'l taglik",
+    "label": {
+      "event": "diaper",
+      "side": null,
+      "duration_min": null,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": "wet"
+    }
+  },
+  {
+    "id": "F021",
+    "text": "шишадан 120 мл",
+    "label": {
+      "event": "bottle",
+      "side": null,
+      "duration_min": null,
+      "amount_ml": 120,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F022",
+    "text": "1 soat 20 daqiqa uxlab turdi",
+    "label": {
+      "event": "sleep",
+      "side": null,
+      "duration_min": 80,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F023",
+    "text": "кундузги уйқу 3 соат",
+    "label": {
+      "event": "sleep",
+      "side": null,
+      "duration_min": 180,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F024",
+    "text": "termometr 38.6 ko'rsatdi",
+    "label": {
+      "event": "temperature",
+      "side": null,
+      "duration_min": null,
+      "amount_ml": null,
+      "temperature": 38.6,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F025",
+    "text": "ўнг кўкрак ярим соат",
+    "label": {
+      "event": "breastfeeding",
+      "side": "right",
+      "duration_min": 30,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F026",
+    "text": "ўн дақиқа ўнг кўкрак билан эмиздим",
+    "label": {
+      "event": "breastfeeding",
+      "side": "right",
+      "duration_min": 10,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F027",
+    "text": "Chap ko'krakdan yigirma besh daqiqa emdi",
+    "label": {
+      "event": "breastfeeding",
+      "side": "left",
+      "duration_min": 25,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F028",
+    "text": "10 daqiqa o'ng ko'krak bilan emizdim",
+    "label": {
+      "event": "breastfeeding",
+      "side": "right",
+      "duration_min": 10,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F029",
+    "text": "Harorat 37.8",
+    "label": {
+      "event": "temperature",
+      "side": null,
+      "duration_min": null,
+      "amount_ml": null,
+      "temperature": 37.8,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F030",
+    "text": "ярим соат ўнг кўкрак билан эмиздим",
+    "label": {
+      "event": "breastfeeding",
+      "side": "right",
+      "duration_min": 30,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F031",
+    "text": "25 min chap ko'krak bilan emizdim",
+    "label": {
+      "event": "breastfeeding",
+      "side": "left",
+      "duration_min": 25,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F032",
+    "text": "qirq daqiqa o'ng ko'krak bilan emizdim",
+    "label": {
+      "event": "breastfeeding",
+      "side": "right",
+      "duration_min": 40,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F033",
+    "text": "Chap ko'krakdan qirq daqiqa emdi",
+    "label": {
+      "event": "breastfeeding",
+      "side": "left",
+      "duration_min": 40,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F034",
+    "text": "ikki soat uxladi",
+    "label": {
+      "event": "sleep",
+      "side": null,
+      "duration_min": 120,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F035",
+    "text": "kunduzgi uyqu bir soat",
+    "label": {
+      "event": "sleep",
+      "side": null,
+      "duration_min": 60,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F036",
+    "text": "таглик алмаштирилди, катта ҳожат",
+    "label": {
+      "event": "diaper",
+      "side": null,
+      "duration_min": null,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": "dirty"
+    }
+  },
+  {
+    "id": "F037",
+    "text": "chap ko'krak yigirma daqiqa",
+    "label": {
+      "event": "breastfeeding",
+      "side": "left",
+      "duration_min": 20,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F038",
+    "text": "20 min uxlab turdi",
+    "label": {
+      "event": "sleep",
+      "side": null,
+      "duration_min": 20,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  },
+  {
+    "id": "F039",
+    "text": "taglik almashtirildi, ho'l",
+    "label": {
+      "event": "diaper",
+      "side": null,
+      "duration_min": null,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": "wet"
+    }
+  },
+  {
+    "id": "F040",
+    "text": "40 мин ухлаб турди",
+    "label": {
+      "event": "sleep",
+      "side": null,
+      "duration_min": 40,
+      "amount_ml": null,
+      "temperature": null,
+      "diaper": null
+    }
+  }
+]
