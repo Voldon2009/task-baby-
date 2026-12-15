@@ -1,0 +1,34 @@
+# GitHub Actions: при каждом push в main проверяем код и собираем Docker-образ.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Установить зависимости
+        run: pip install -r requirements.txt
+      - name: Проверить решение (фразы, прогнозы, плохой ввод)
+        run: python ci_check.py
+
+  docker:
+    needs: test                     # образ собираем, только если проверки прошли
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Собрать образ
+        run: docker build -t my-app .
+      - name: Запустить контейнер и проверить, что сайт отвечает
+        run: |
+          docker run -d -p 8000:8000 --name app my-app
+          for i in $(seq 1 30); do curl -sf http://localhost:8000/health && break; sleep 1; done
+          curl -sf http://localhost:8000/health
+          curl -sf -X POST http://localhost:8000/parse -H "Content-Type: application/json" -d '{"text":"chap ko`krak 15 daqiqa"}'
