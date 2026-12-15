@@ -1,2 +1,17 @@
-numpy>=1.24
-pandas>=2.0
+# Основные библиотеки
+numpy==2.1.3
+pandas==2.2.3
+flask==3.0.3
+gunicorn==23.0.0
+
+# Их зависимости (зафиксированы, чтобы образ собирался одинаково)
+blinker==1.9.0
+click==8.5.1
+itsdangerous==2.2.0
+jinja2==3.1.6
+markupsafe==3.0.4
+packaging==26.4
+python-dateutil==4.0.0
+pytz==2026.6
+tzdata==2026.6
+werkzeug==3.1.9
